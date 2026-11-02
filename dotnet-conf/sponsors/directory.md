@@ -7,6 +7,10 @@ description: "Authoritative central directory of institutional hosts, technology
 
 This central directory maintains permanent organizational profiles for all institutional partners, technology providers, and community platform sponsors who support **.NET Conf Amravati**.
 
+::: info Overarching Club Sponsorship Framework
+This directory records conference-specific sponsor profiles for .NET Conf Amravati. For the overarching, club-wide sponsorship policies, in-kind tool grants, and step-by-step application procedures (including JetBrains licenses and .xyz domain grants), refer to **[Chapter 7: Sponsorship and Partnerships](/chapter-7/)** in the Club Handbook.
+:::
+
 ---
 
 ## 1. Institutional Host & Infrastructure Partner
@@ -28,28 +32,70 @@ This central directory maintains permanent organizational profiles for all insti
 ## 2. In-Kind Technology & Tool Partners
 
 ### Org-02: .xyz Domains
+
+<div class="sponsor-profile-card">
+  <div class="sponsor-profile-header">
+    <div class="sponsor-logo-container">
+      <img src="/gen-xyz.png" alt=".xyz Domains Official Banner" class="sponsor-logo-img wide" />
+    </div>
+    <div class="sponsor-profile-meta">
+      <span class="badge badge-info">In-Kind Technology Partner</span>
+      <h4 class="sponsor-name">XYZ.COM LLC (.xyz Domains)</h4>
+      <p class="sponsor-tagline">Global Top-Level Domain Registry for Next-Gen Creators</p>
+      <div class="sponsor-links">
+        <a href="https://gen.xyz/" target="_blank" rel="noreferrer" class="sponsor-link-btn">Official Website ↗</a>
+        <a href="https://gen.xyz/account/submitticket.php?step=2&deptid=8" target="_blank" rel="noreferrer" class="sponsor-link-btn highlight">Submit Sponsorship Ticket (Dept 8) ↗</a>
+        <a href="/chapter-7/#_7-5-in-kind-technology-partner-xyz-domains" class="sponsor-link-btn">Club Sponsorship Guide →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 - **Organization Name:** XYZ.COM LLC
 - **Official Website:** [https://gen.xyz/](https://gen.xyz/)
 - **Category:** In-Kind Technology Partner
+- **Sponsorship Request Portal:** [https://gen.xyz/account/submitticket.php?step=2&deptid=8](https://gen.xyz/account/submitticket.php?step=2&deptid=8) *(Dept ID 8: Event Sponsorship)*
 - **Description:** Leading global registry for the .xyz domain and next-generation web addresses, dedicated to empowering student developers and creators worldwide.
 - **Relationship Owner:** Technical Program Lead / Microsoft Student Club PRPCEM
 - **Supported Editions:**
   - [.NET Conf Amravati 2025](/dotnet-conf/editions/2025) — In-Kind Domain Grants: Free domain registrations for 200 attendees, each valued at $15 USD (Total Fair Market Value: $3,000 USD).
   - [.NET Conf Amravati 2026](/dotnet-conf/editions/2026) — In-Kind Domain Grants: 500+ free domain registrations for registered delegates (Valued at $7,500+ USD).
 - **Deliverables:** Free 1-year custom domain vouchers distributed directly to student delegates to deploy their personal portfolios, web apps, and .NET projects.
+- **Club-Wide Application Guide:** See [Chapter 7: Sponsorship and Partnerships — .xyz Domains](/chapter-7/#_7-5-in-kind-technology-partner-xyz-domains) for full outreach instructions.
 
 ---
 
 ### Org-03: JetBrains
+
+<div class="sponsor-profile-card">
+  <div class="sponsor-profile-header">
+    <div class="sponsor-logo-container">
+      <img src="/jetbrains-beam.png" alt="JetBrains Official Logo" class="sponsor-logo-img" />
+    </div>
+    <div class="sponsor-profile-meta">
+      <span class="badge badge-success">In-Kind Technology Partner</span>
+      <h4 class="sponsor-name">JetBrains s.r.o.</h4>
+      <p class="sponsor-tagline">Essential Tools for Software Developers and Teams</p>
+      <div class="sponsor-links">
+        <a href="https://www.jetbrains.com/" target="_blank" rel="noreferrer" class="sponsor-link-btn">Official Website ↗</a>
+        <a href="https://www.jetbrains.com/community/support/" target="_blank" rel="noreferrer" class="sponsor-link-btn highlight">Community Support Program ↗</a>
+        <a href="/chapter-7/#_7-4-in-kind-technology-partner-jetbrains" class="sponsor-link-btn">Club Sponsorship Guide →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 - **Organization Name:** JetBrains s.r.o.
 - **Official Website:** [https://www.jetbrains.com/](https://www.jetbrains.com/)
 - **Category:** In-Kind Developer Tools & IDE Partner
+- **Community Program:** [JetBrains Community Support & Event Sponsorship](https://www.jetbrains.com/community/support/)
 - **Description:** Global software development company providing world-class tools and IDEs, including JetBrains Rider (the cross-platform .NET IDE) and ReSharper for Visual Studio.
 - **Relationship Owner:** Technical Program Lead / Microsoft Student Club PRPCEM
 - **Supported Editions:**
   - [.NET Conf Amravati 2025](/dotnet-conf/editions/2025) — 4 Product License Vouchers, each valued at $200 USD (Total Fair Market Value: $800 USD).
   - [.NET Conf Amravati 2026](/dotnet-conf/editions/2026) — 6 Product License Vouchers, each valued at $250 USD (Total Fair Market Value: $1,500 USD).
 - **Deliverables:** 100% complimentary All Products Pack / Rider IDE vouchers awarded to outstanding student hackathon contributors, interactive session winners, and community contributors.
+- **Club-Wide Application Guide:** See [Chapter 7: Sponsorship and Partnerships — JetBrains](/chapter-7/#_7-4-in-kind-technology-partner-jetbrains) for general club guidelines.
 
 ---
 

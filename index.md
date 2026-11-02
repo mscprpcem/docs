@@ -98,6 +98,18 @@ At the beginning of each academic year, the leadership team should define priori
 
 ---
 
+## 1.9 Club Handbook Navigation
+
+- [Chapter 1: Introduction to MSC PRPCEM](/)
+- [Chapter 2: Organizational Structure](/chapter-2/)
+- [Chapter 3: Member Onboarding](/chapter-3/)
+- [Chapter 4: Club Policies and Code of Conduct](/chapter-4/)
+- [Chapter 5: Team Operations and Management](/chapter-5/)
+- [Chapter 6: Event Management](/chapter-6/)
+- [Chapter 7: Sponsorship and Partnerships](/chapter-7/)
+
+---
+
 ## References
 
 - [MSC PRPCEM Official Website](https://mscprpcem.tech/)

@@ -69,7 +69,7 @@ MSC PRPCEM's operational responsibilities are organized into the following depar
 | **Events & Logistics** | Event planning and execution |
 | **Social Media** | Promotions and community engagement |
 | **Outreach & Partnerships** | Speakers and external collaborations |
-| **Sponsorship** | Sponsorship proposals and coordination |
+| **[Sponsorship](/chapter-7/)** | Sponsorship proposals, corporate relations, and in-kind tool grants (See [Chapter 7](/chapter-7/)) |
 
 ---
 

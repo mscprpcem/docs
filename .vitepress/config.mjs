@@ -26,6 +26,7 @@ export default defineConfig({
     logo: '/MSC_logo.png',
     nav: [
       { text: 'Club Handbook', link: '/' },
+      { text: 'Sponsorship Guide', link: '/chapter-7/' },
       {
         text: '.NET Conf Amravati',
         items: [
@@ -162,7 +163,8 @@ export default defineConfig({
             { text: 'Chapter 3: Member Onboarding', link: '/chapter-3/' },
             { text: 'Chapter 4: Club Policies and Code of Conduct', link: '/chapter-4/' },
             { text: 'Chapter 5: Team Operations and Management', link: '/chapter-5/' },
-            { text: 'Chapter 6: Event Management', link: '/chapter-6/' }
+            { text: 'Chapter 6: Event Management', link: '/chapter-6/' },
+            { text: 'Chapter 7: Sponsorship and Partnerships', link: '/chapter-7/' }
           ]
         },
         {

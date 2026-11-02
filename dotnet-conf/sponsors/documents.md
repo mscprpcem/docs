@@ -107,3 +107,16 @@ Within 14 business days following the event, the Sponsorship Team must compile a
 - Summary of attendee feedback ratings relevant to sponsor sessions or booths.
 - Formal Letter of Appreciation signed by the College Principal.
 - Early renewal invitation for the subsequent conference edition.
+
+---
+
+## 5. In-Kind Technology Partner Request Portals
+
+For fast turnaround on in-kind software licenses and custom domain grants:
+
+| Partner | Program / Portal Link | Purpose | Detailed Guidelines |
+|---|---|---|---|
+| **.xyz Domains** | [https://gen.xyz/account/submitticket.php?step=2&deptid=8](https://gen.xyz/account/submitticket.php?step=2&deptid=8) | Submit official support ticket for 200–500+ free 1-year domain vouchers (Dept 8). | [Chapter 7: .xyz Domains Guide](/chapter-7/#_7-5-in-kind-technology-partner-xyz-domains) |
+| **JetBrains** | [https://www.jetbrains.com/community/support/](https://www.jetbrains.com/community/support/) | Apply for complimentary All Products Pack & Rider IDE license vouchers. | [Chapter 7: JetBrains Guide](/chapter-7/#_7-4-in-kind-technology-partner-jetbrains) |
+| **Sessionize** | [https://sessionize.com/](https://sessionize.com/) | Configure Call for Speakers (CFS) and schedule integration. | [Partnership Directory](/dotnet-conf/sponsors/partnerships) |
+

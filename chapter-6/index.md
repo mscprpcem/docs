@@ -76,6 +76,7 @@ The organizing team should:
 - Collect receipts and supporting documents.
 - Submit expenses to the Treasurer or designated approver.
 - Record final expenditure and any remaining funds according to club procedures.
+- For external sponsorships, in-kind developer tool grants (JetBrains, .xyz Domains), and partner acquisition workflows, follow [Chapter 7: Sponsorship and Partnerships](/chapter-7/).
 
 ---
 
