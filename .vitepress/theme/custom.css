@@ -1529,3 +1529,65 @@ body::before {
   color: #0f172a !important;
 }
 
+.dnc-docs-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1b1145 0%, #3b1e8c 55%, #005a9e 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 24px rgba(81, 43, 212, 0.16);
+}
+
+.dnc-docs-banner__content {
+  flex: 1 1 360px;
+}
+
+.dnc-docs-banner__badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.dnc-docs-banner__title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.dnc-docs-banner__desc {
+  margin: 0 !important;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.dnc-docs-banner__cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1b1145 !important;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+.dnc-docs-banner__cta:hover {
+  background: #eef2ff;
+}
+

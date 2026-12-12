@@ -1,0 +1,30 @@
+{
+  "routes": [
+    {
+      "route": "/dnc",
+      "redirect": "https://dnc.mscprpcem.tech/",
+      "statusCode": 302
+    },
+    {
+      "route": "/dnc26",
+      "redirect": "https://dnc.mscprpcem.tech/",
+      "statusCode": 302
+    },
+    {
+      "route": "/dotnetconf",
+      "redirect": "https://dnc.mscprpcem.tech/",
+      "statusCode": 302
+    },
+    {
+      "route": "/conf",
+      "redirect": "https://dnc.mscprpcem.tech/",
+      "statusCode": 302
+    },
+    {
+      "route": "/conference",
+      "redirect": "https://dnc.mscprpcem.tech/",
+      "statusCode": 302
+    }
+  ]
+}
+
