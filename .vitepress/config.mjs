@@ -27,7 +27,6 @@ export default defineConfig({
     nav: [
       { text: 'Club Handbook', link: '/' },
       { text: 'Sponsorship Guide', link: '/chapter-7/' },
-      { text: '.NET Conf \'26 Portal', link: 'https://dnc.mscprpcem.tech/' },
       {
         text: '.NET Conf Amravati',
         items: [
